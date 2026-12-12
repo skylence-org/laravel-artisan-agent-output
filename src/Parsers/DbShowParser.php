@@ -21,11 +21,11 @@ final class DbShowParser implements CommandParser
 
         $tables = array_map(fn (array $table): array => [
             'name' => $table['name'],
-            'schema' => $table['schema'] ?? null,
-            'size' => $table['size'] ?? null,
-            'engine' => $table['engine'] ?? null,
-            'collation' => $table['collation'] ?? null,
-            'comment' => $table['comment'] ?? null,
+            'schema' => $table['schema'],
+            'size' => $table['size'],
+            'engine' => $table['engine'],
+            'collation' => $table['collation'],
+            'comment' => $table['comment'],
         ], $schema->getTables());
 
         $platform = [

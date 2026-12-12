@@ -30,7 +30,6 @@ final class AgentOutputStyle extends OutputStyle
     }
 
     /** @param string|iterable<string> $messages */
-
     public function write(string|iterable $messages, bool $newline = false, int $options = 0): void
     {
         if (self::$muted) {
@@ -41,7 +40,6 @@ final class AgentOutputStyle extends OutputStyle
     }
 
     /** @param string|iterable<string> $messages */
-
     public function writeln(string|iterable $messages, int $type = self::OUTPUT_NORMAL): void
     {
         if (self::$muted) {
